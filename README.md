@@ -9,6 +9,8 @@ Built to stop four common single-node failures without Redis, Docker, or externa
 3. **Overlapping cron double-runs (`SqliteWalLease`)** — Atomic SQLite WAL leases with TTL expiry, stale-worker takeover, renewal, and owner-scoped release.
 4. **Webhook replay & secret rotation gaps (`verify_hmac_and_nonce`)** — Dual-key constant-time SHA-256 HMAC (`hmac.compare_digest`) validated **before** atomic SQLite nonce deduplication.
 
+> **Need the drop-in HTTP proxy & live dashboard?** Download the runnable **`faultless_gateway.py`** server (`--port 8090`), live `/admin` web UI, SQLite WAL dead-letter replay queue, and complete 30-day verified `.py` suite (MIT) — [**$3 with code `YEAREND50`** (50% off $6 through Dec 31, 2026)](https://whop.com/checkout/plan_xZHuNiWiiXNuQ/?utm_source=github&utm_medium=readme_top&utm_campaign=yearend50&sku=complete-18day-python-reliability-code-pack) · [$2 Supporter Tip](https://whop.com/checkout/plan_CAcJaGu00Zr9N/?utm_source=github&utm_medium=readme_top&utm_campaign=yearend50&sku=daily-dispatch-supporter-tip).
+
 ## Install
 
 Zero runtime dependencies (`dependencies = []`, Python 3.11+ stdlib only):
@@ -208,10 +210,11 @@ python3 -I -m unittest discover -s tests -v
 | SQLite WAL Dead-Letter Queue (DLQ) & Safe Replay Endpoints | — | Included |
 | Complete 30+ Day Verified `.py` Reliability Suite & Unit Tests | — | Included |
 
-- **Download the Gateway Suite (MIT):** <https://whop.com/checkout/plan_xZHuNiWiiXNuQ/> — use code **`YEAREND50`** for **50% off (\$3 instead of \$6)** through Dec 31, 2026 (first 25 builders).
+- **Download the Gateway Suite (MIT):** [https://whop.com/checkout/plan_xZHuNiWiiXNuQ/](https://whop.com/checkout/plan_xZHuNiWiiXNuQ/?utm_source=github&utm_medium=readme_table&utm_campaign=yearend50&sku=complete-18day-python-reliability-code-pack) — use code **`YEAREND50`** for **50% off ($3 instead of $6)** through Dec 31, 2026 (first 25 builders).
 
 ## Links
 
+- Author & Official Entity Home: Tharusha Nuwansara — <https://nuwansaratharusha.github.io/>
 - Source Repository: <https://github.com/nuwansaratharusha/faultless-guardrails>
 - Full Gateway & Interactive Reader: <https://faultlessai.whop.site/>
-- Production Reliability Consulting: <https://zipsolutions.lk>
+- Production Reliability Consulting: <https://zipsolutions.co/>
